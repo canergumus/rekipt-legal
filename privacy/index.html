@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rekipt – Gizlilik Politikası / Privacy Policy</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo">R</div>
+    <div>
+      <h1>Rekipt</h1>
+      <p>Gizlilik Politikası · Privacy Policy</p>
+    </div>
+  </div>
+</header>
+<nav class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+<main class="wrap">
+
+<section class="doc" id="tr" lang="tr">
+<h2>Gizlilik Politikası</h2>
+<p class="meta">Yürürlük tarihi: 10 Kasım 2026</p>
+
+<p>Bu politika, Rekipt iOS uygulamasının ("Uygulama") hangi verileri nasıl işlediğini açıklar. Uygulamanın geliştiricisi ve veri sorumlusu Caner Gümüş'tür ("biz"). İletişim: <a href="mailto:cnrmus@gmail.com">cnrmus@gmail.com</a>.</p>
+
+<h3>Kısaca</h3>
+<ul>
+  <li>Hesap açman gerekmez; adını, e-postanı ya da telefon numaranı istemeyiz.</li>
+  <li>Harcamaların ve fiş fotoğrafların <strong>yalnızca telefonunda</strong> saklanır.</li>
+  <li>Fiş fotoğrafı telefonundan çıkmaz. AI ile okuma için yalnızca fotoğraftan telefonda çıkarılan <strong>metin</strong> sunucumuza gönderilir ve saklanmaz.</li>
+  <li>Reklam, analiz (analytics) ya da izleme (tracking) aracı kullanmayız; verilerini satmayız.</li>
+</ul>
+
+<h3>1. Telefonunda kalan veriler</h3>
+<p>Girdiğin harcamalar (işletme, tutar, para birimi, tarih, kategori, not) ve fiş fotoğrafları yalnızca cihazındaki uygulama deposunda tutulur. Bunlara biz erişemeyiz. Uygulamayı silersen bu veriler de silinir. "Verilerimi yedekle (CSV)" ya da "CSV Dışa Aktar" ile oluşturduğun dosyalar yalnızca senin seçtiğin yere (ör. Dosyalar, iCloud Drive, e-posta) kaydedilir.</p>
+
+<h3>2. Fiş okuma (AI)</h3>
+<p>Bir fiş taradığında fotoğraftaki yazılar telefonunda, Apple'ın cihaz üstü metin tanıma özelliğiyle okunur. Ardından yalnızca bu metin (en fazla 8.000 karakter), varsayılan para birimin, tarih ve dil bilginle birlikte sunucumuza gönderilir. Sunucumuz metni işletme, tutar, tarih ve kategoriyi çıkarması için Google'ın Gemini API'sine iletir ve sonucu telefonuna döndürür. Fiş metnini veya sonucunu sunucumuzda saklamaz ve kayıtlara (log) yazmayız. Google bu metni <a href="https://ai.google.dev/gemini-api/terms">Gemini API Koşulları</a> çerçevesinde işler.</p>
+<p>Fiş metninde, fişin içeriğine bağlı olarak işletme adı, adres, ödeme yöntemi ya da kartının son haneleri gibi bilgiler bulunabilir. Bunları göndermek istemiyorsan harcamayı elle girebilirsin; elle giriş hiçbir veri göndermez.</p>
+
+<h3>3. Sunucumuzda tutulan veriler</h3>
+<p>Ücretsiz aylık tarama sınırını uygulamak, kötüye kullanımı önlemek ve uygulamanın gerçek bir Apple cihazında çalıştığını doğrulamak için şunları saklarız:</p>
+<table>
+  <tr><th>Veri</th><th>Neden</th></tr>
+  <tr><td>Kurulum kimliği: uygulama ilk açıldığında üretilen, kimliğinle bağlantısı olmayan rastgele bir kod</td><td>Aylık sınır, hız sınırı ve abonelik eşleştirme</td></tr>
+  <tr><td>Her fiş okuma isteğinin zamanı ve başarılı olup olmadığı</td><td>Aylık sınır ve kötüye kullanımı önleme</td></tr>
+  <tr><td>Apple App Attest anahtarının açık anahtarı ve sayacı</td><td>İsteklerin gerçek Rekipt uygulamasından geldiğini doğrulama</td></tr>
+</table>
+<p>Bu kayıtlar adını, e-postanı, IP adresini ya da fiş içeriğini içermez. Kurulum kimliğini Uygulamada Ayarlar → Hakkında → Destek kimliği bölümünde görebilir ve kopyalayabilirsin.</p>
+
+<h3>4. Abonelikler</h3>
+<p>Satın alma ve ödeme işlemleri Apple tarafından yapılır; kart bilgilerini görmeyiz. Abonelik durumunu yönetmek için RevenueCat hizmetini kullanırız. RevenueCat'e kurulum kimliğin ve Apple'dan gelen satın alma bilgileri (ürün, tarih, durum) iletilir. Ayrıntılar: <a href="https://www.revenuecat.com/privacy">RevenueCat Gizlilik Politikası</a>.</p>
+
+<h3>5. Hizmet sağlayıcılar ve yurt dışına aktarım</h3>
+<p>Verileri yukarıdaki amaçlarla şu hizmet sağlayıcılarla paylaşırız: Supabase (sunucu ve veritabanı), Google (Gemini API, fiş metninin işlenmesi), RevenueCat (abonelik yönetimi) ve Apple (ödeme, App Attest). Bu sağlayıcıların sunucuları Türkiye dışında bulunabilir. Bu aktarım, istediğin hizmeti (fiş okuma, abonelik) sunabilmemiz için gereklidir.</p>
+
+<h3>6. İzinler</h3>
+<p>Kamera izni yalnızca fiş fotoğrafı çekmek için istenir. Galeriden seçimde yalnızca seçtiğin fotoğrafa erişilir. İzinleri dilediğin zaman iPhone Ayarlar'ından kapatabilirsin.</p>
+
+<h3>7. Saklama süresi</h3>
+<p>Sunucudaki kullanım kayıtlarını aylık sınır ve kötüye kullanımı önleme için gerektiği sürece, en fazla 12 ay saklarız. Telefonundaki veriler, sen silene ya da uygulamayı kaldırana kadar telefonunda kalır.</p>
+
+<h3>8. Hakların</h3>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve uygulanabildiği ölçüde GDPR kapsamında verilerine erişme, düzeltilmesini ya da silinmesini isteme ve işlenmesine itiraz etme hakkın vardır. Sunucudaki kayıtlarının silinmesi için <a href="mailto:cnrmus@gmail.com">cnrmus@gmail.com</a> adresine Destek kimliğinle birlikte yazman yeterli. Talebini en geç 30 gün içinde yanıtlarız.</p>
+
+<h3>9. Çocuklar</h3>
+<p>Uygulama 13 yaşından küçük çocuklara yönelik değildir ve bilerek çocuklardan veri toplamayız.</p>
+
+<h3>10. Değişiklikler</h3>
+<p>Bu politikayı güncellersek bu sayfadaki yürürlük tarihini değiştiririz. Önemli değişiklikleri Uygulama içinde de duyururuz.</p>
+</section>
+
+<section class="doc" id="en" lang="en">
+<h2>Privacy Policy</h2>
+<p class="meta">Effective: November 10, 2026</p>
+
+<p>This policy explains what data the Rekipt iOS app (the "App") processes and how. The App is developed by Caner Gümüş ("we"), who is the data controller. Contact: <a href="mailto:cnrmus@gmail.com">cnrmus@gmail.com</a>.</p>
+
+<h3>In short</h3>
+<ul>
+  <li>No account needed; we don't ask for your name, email or phone number.</li>
+  <li>Your expenses and receipt photos are stored <strong>only on your phone</strong>.</li>
+  <li>Receipt photos never leave your phone. For AI reading, only the <strong>text</strong> recognized on your phone is sent to our server, and it is not stored.</li>
+  <li>We use no advertising, analytics or tracking tools, and we don't sell your data.</li>
+</ul>
+
+<h3>1. Data that stays on your phone</h3>
+<p>The expenses you enter (merchant, amount, currency, date, category, note) and receipt photos are kept only in the App's storage on your device. We cannot access them. Deleting the App deletes them. Files you create with "Back up my data (CSV)" or "Export CSV" are saved only where you choose (e.g. Files, iCloud Drive, email).</p>
+
+<h3>2. Receipt reading (AI)</h3>
+<p>When you scan a receipt, the text in the photo is recognized on your phone using Apple's on-device text recognition. Only that text (up to 8,000 characters), together with your default currency, today's date and your language, is sent to our server. Our server passes the text to Google's Gemini API to extract the merchant, amount, date and category, and returns the result to your phone. We do not store or log the receipt text or the result on our server. Google processes the text under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms</a>.</p>
+<p>Depending on the receipt, its text may include the store name, address, payment method or the last digits of your card. If you prefer not to send it, enter the expense manually; manual entry sends nothing.</p>
+
+<h3>3. Data we keep on our server</h3>
+<p>To apply the monthly free scan limit, prevent abuse and verify that the App runs on a genuine Apple device, we keep:</p>
+<table>
+  <tr><th>Data</th><th>Purpose</th></tr>
+  <tr><td>Installation ID: a random code created when the App first opens, not linked to your identity</td><td>Monthly limit, rate limits and matching your subscription</td></tr>
+  <tr><td>Time of each receipt-reading request and whether it succeeded</td><td>Monthly limit and abuse prevention</td></tr>
+  <tr><td>Public key and counter of the Apple App Attest key</td><td>Verifying that requests come from the genuine Rekipt app</td></tr>
+</table>
+<p>These records do not include your name, email, IP address or receipt contents. You can see and copy your installation ID in the App under Settings → About → Support ID.</p>
+
+<h3>4. Subscriptions</h3>
+<p>Purchases and payments are handled by Apple; we never see your card details. We use RevenueCat to manage subscription status. Your installation ID and the purchase information Apple provides (product, dates, status) are shared with RevenueCat. Details: <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</p>
+
+<h3>5. Service providers and international transfers</h3>
+<p>For the purposes above we share data with: Supabase (server and database), Google (Gemini API, processing receipt text), RevenueCat (subscription management) and Apple (payments, App Attest). Their servers may be located outside your country. These transfers are necessary to provide the services you request (receipt reading, subscriptions).</p>
+
+<h3>6. Permissions</h3>
+<p>Camera access is requested only to photograph receipts. When choosing from your library, the App can access only the photo you pick. You can turn permissions off at any time in iPhone Settings.</p>
+
+<h3>7. Retention</h3>
+<p>We keep usage records on our server for as long as needed for the monthly limit and abuse prevention, and no longer than 12 months. Data on your phone stays there until you delete it or remove the App.</p>
+
+<h3>8. Your rights</h3>
+<p>Under Turkey's Personal Data Protection Law (KVKK) and, where applicable, the GDPR, you can request access to, correction or deletion of your data and object to its processing. To delete the records on our server, email <a href="mailto:cnrmus@gmail.com">cnrmus@gmail.com</a> with your Support ID. We respond within 30 days.</p>
+
+<h3>9. Children</h3>
+<p>The App is not directed at children under 13, and we do not knowingly collect data from children.</p>
+
+<h3>10. Changes</h3>
+<p>If we update this policy, we will change the effective date on this page and announce significant changes in the App.</p>
+</section>
+</main>
+<footer>Rekipt · <a href="../terms/">Kullanım Koşulları / Terms of Use</a></footer>
+</body>
+</html>
